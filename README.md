@@ -33,6 +33,7 @@
 
 ## Stencils
 
+- [Carbon Studio](https://carbon.deepfundai.com/) - Browser-local 1-bit thermal tattoo stencil workbench with contour shading maps, solid-fill hollowing, pre-mirrored preview, multi-page cm-exact PDF tiling, and free 100 mm calibration PDFs. (freemium)
 - [LastingLine Tattoo Stencil Maker](https://lastingline.com/tattoo-stencil-maker) - Turns a design or drawing into a stencil outline in the browser; the image never leaves your device.
 - [FreeStencilMaker](https://freestencilmaker.com) - Turns a photo into a multi-layer stencil; exports SVG, PDF or DXF.
 
