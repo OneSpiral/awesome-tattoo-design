@@ -35,6 +35,7 @@
 
 - [LastingLine Tattoo Stencil Maker](https://lastingline.com/tattoo-stencil-maker) - Turns a design or drawing into a stencil outline in the browser; the image never leaves your device.
 - [FreeStencilMaker](https://freestencilmaker.com) - Turns a photo into a multi-layer stencil; exports SVG, PDF or DXF.
+- [Tattoo AI (Android)](https://play.google.com/store/apps/details?id=com.play3rs.tattoogenerator) - Turns a text idea or a photo into a printable tattoo stencil, exported as PDF or image (freemium).
 
 ## Lettering
 
